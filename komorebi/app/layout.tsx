@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -18,7 +19,10 @@ export default function RootLayout({
   return (
     <html lang="vi">
       <head><link rel="stylesheet" href="/fonts/fonts.css"/></head>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        {children}
+        <Script src="https://app.hnquan.io.vn/widget.js" data-w="w2arsdulnccce6oy2" strategy="afterInteractive" />
+      </body>
     </html>
   );
 }
